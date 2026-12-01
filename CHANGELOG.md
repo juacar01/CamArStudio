@@ -4,6 +4,18 @@ Todas las versiones notables, mejoras de rendimiento y correcciones de este proy
 
 ---
 
+## [v0.1.20] — 2026-12-01
+
+### Novedades
+- **Pixelado de censura cuando se pierde la cara.** Si te agachas a recoger algo, giras o te queda a la vista un solo ojo y CamAR Studio deja de ver tu cara, toda la imagen se cubre al instante con un mosaico, como una imagen censurada, en lugar de mostrar el retoque a medias. El mosaico se mantiene mientras sigas en la imagen sin cara detectada y se desvanece en un segundo al volver a detectarla, o cuando sales de escena. Funciona en todos los planes.
+
+### Instalación
+Descarga `CamAr-Studio-v0.1.20-Setup.exe` y ábrelo. Windows puede mostrar «Windows protegió tu PC» porque el instalador aún no lleva firma digital: pulsa **Más información** y luego **Ejecutar de todas formas**.
+
+Requisitos: Windows 10 u 11 de 64 bits y GPU compatible con DirectX 11.
+
+---
+
 ## [v0.1.19] — 2026-11-26
 
 ### Mejoras
