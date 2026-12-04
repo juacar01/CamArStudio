@@ -4,6 +4,30 @@ Todas las versiones notables, mejoras de rendimiento y correcciones de este proy
 
 ---
 
+## [v0.1.21] — 2026-12-04
+
+### Novedades
+- **Máxima nitidez.** Si tu webcam da más de 1080p, elige 1440p o 4K en la lista de resoluciones: CamAR Studio la reduce a 1080p antes de retocar y entrega siempre 1080p. La imagen sale más nítida que con el modo 1080p de la cámara. La resolución se elige a mano y pide más al equipo.
+
+### Mejoras
+- **Looks revisados:** sombras, delineado, pestañas (ahora también inferiores), cejas con relleno suave, labios, rubor, lentes de color e iluminación de frente y barbilla.
+- **Limpieza de ruido:** mide mejor el grano de la cámara y limpia más las zonas muy oscuras. En ropa y pelo oscuros puede perderse algo de textura.
+- **Pupilentes** redondos y mirada igualada entre los dos ojos.
+- La calidad ya no se reduce a 60 fps cuando el equipo entrega todas las imágenes a tiempo.
+
+### Correcciones
+- La línea de la nariz se queda en su sitio con la cara en horizontal.
+- El brillo de labios ya no se ve como una raya blanca.
+- Las sombras ya no marcan una franja ni una raya en el extremo del ojo, y el delineado se ve entero en cualquier ángulo.
+- Ocho looks (Celebrity Fashion, Diamond, Ex Machina, Pink Beam, Pink Frosting, Sakura Light, Sakura Sheer y Silk Satin) quedan por ahora sin su brillo de purpurina.
+
+### Instalación
+Descarga `CamAr-Studio-v0.1.21-Setup.exe` y ábrelo. Windows puede mostrar «Windows protegió tu PC» porque el instalador aún no lleva firma digital: pulsa **Más información** y luego **Ejecutar de todas formas**.
+
+Requisitos: Windows 10 u 11 de 64 bits y GPU compatible con DirectX 11.
+
+---
+
 ## [v0.1.20] — 2026-12-01
 
 ### Novedades
