@@ -4,6 +4,24 @@ Todas las versiones notables, mejoras de rendimiento y correcciones de este proy
 
 ---
 
+## [v0.1.22] — 2026-12-07
+
+### Mejoras
+- **Ojos y labios más definidos:** la definición de ojos oscurece mejor la línea de las pestañas y aclara la línea de agua y el lagrimal; la de labios marca algo más el borde, las comisuras y el volumen, sin dibujar un contorno duro.
+- **Aclarado de piel más natural:** con el mismo valor aclara menos y la curva sube más despacio al principio. Si lo tenías muy alto en un look o perfil, notarás menos efecto.
+- **Piel con más textura:** poros y vello quedan aparte de las manchas, así el suavizado y el corrector no dejan la piel de cera.
+- **Limpieza de ruido más precisa:** con una cámara limpia ya no se extiende a la cara la fuerza que piden las sombras.
+
+### Antes de actualizar
+- La **nitidez de cámara** por defecto pasa de 20 % a 0, igual que en el plugin de OBS. Los perfiles de cámara que ya tenías guardados conservan su valor; el deslizador sigue disponible.
+
+### Instalación
+Descarga `CamAr-Studio-v0.1.22-Setup.exe` y ábrelo. Windows puede mostrar «Windows protegió tu PC» porque el instalador aún no lleva firma digital: pulsa **Más información** y luego **Ejecutar de todas formas**.
+
+Requisitos: Windows 10 u 11 de 64 bits y GPU compatible con DirectX 11.
+
+---
+
 ## [v0.1.21] — 2026-12-04
 
 ### Novedades
